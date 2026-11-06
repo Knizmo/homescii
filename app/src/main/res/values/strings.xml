@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">homescii</string>
+    <string name="widget_label">homescii</string>
+    <string name="widget_desc">animated ascii art, looping on your home screen</string>
+    <string name="widget_empty">[tap to pick ascii art]</string>
+</resources>

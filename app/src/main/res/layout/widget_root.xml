@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Card behind the art: tinted and faded from code. -->
+    <ImageView
+    android:importantForAccessibility="no"
+        android:id="@+id/bg_round"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_round"
+        android:visibility="gone" />
+
+    <ImageView
+    android:importantForAccessibility="no"
+        android:id="@+id/bg_square"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_square"
+        android:visibility="gone" />
+
+    <!-- The loop: one ImageView per frame, flipped by the home screen itself. -->
+    <ViewFlipper
+        android:id="@+id/flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:autoStart="true"
+        android:flipInterval="100"
+        android:measureAllChildren="false" />
+
+    <TextView
+        android:id="@+id/msg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="@string/widget_empty"
+        android:textColor="#CFD1D6"
+        android:textSize="13sp" />
+</FrameLayout>
